@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <title>Registro</title>
+</head>
+<body>
+    <section>
+        <h2>Registro</h2>
+        <form id="signupForm">
+            <label>Nombre</label>
+            <input type="text" placeholder="..." id="name" required autofocus>
+            <label>Mail</label>
+            <input type="email" placeholder="..." id="email" required>
+            <label>Contraseña</label>
+            <input type="password" placeholder="..." id="password" required>
+            <label> Confirmar Contraseña</label>
+            <input type="password" placeholder="..." id="confirmPassword" required>
+            <label>Fecha de Nacimiento</label>
+            <input type="date" id="birthdate" required>
+            <label> Grupo Sanguineo </label>
+            <select id="bloodtype" required>
+        <option value="" disabled selected>Selecciona tu grupo sanguineo</option>
+    </select>
+<label class="checkbox-container">
+    He llegit i accepto la
+    <a href="politica-privacitat.html">
+        Política de Privacitat (RGPD)
+    </a>
+    <input type="checkbox" id="accept-privacy" name="accept-privacy" required>
+</label>
+            <input type="submit" value="Registrarse">
+        </form>
+        <p>Ya estas registrado ? <a href="login.html">Login</a></p>
+    </section>
+    <script src="js/signup.js"></script>
+</body>
+</html>

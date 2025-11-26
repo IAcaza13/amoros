@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <title>My Profile</title>
+</head>
+<body>
+     <section>
+        <h1>Intranet </h1>
+       <nav id ="navButtons">
+        <button id="aboutme">About Me</button>
+        <button id="myprofile">My Profile</button>
+        <button id="mytreatments">My Treatments</button>
+        <button id="logout">Logout</button>
+    </nav>
+    <hr style="width: 80%;margin: 1em 0;">
+        <h1>My Profile</h1>
+        <p>Aquí puedes ver y editar tus datos de paciente.</p>
+        
+            <div id="profile-container">
+            <div id="message-container" style="color: red;"></div>
+            
+            <form id="profile-form">
+                <input type="hidden" id="profile-id"> 
+                
+                <label for="profile-name">Nombre:</label>
+                <input type="text" id="profile-name" required><br><br>
+
+                <label for="profile-email">Email:</label>
+                <input type="email" id="profile-email" required><br><br>
+
+                <label for="profile-password">Contraseña:</label>
+                <input type="password" id="profile-password" required><br><br>
+                
+                <label for="profile-birthdate">Fecha de Nacimiento:</label>
+                <input type="date" id="profile-birthdate" required><br><br>
+
+                <label for="profile-bloodgroup">Grupo Sanguíneo:</label>
+            <select id="profile-bloodgroup" required>
+        <option value="" disabled >Selecciona tu grupo sanguineo</option>
+    </select>
+                <button type="submit">Guardar Cambios</button>
+            </form>
+        </div>
+        
+    </section>
+    <script src="js/myprofile.js"></script>
+    <script src="js/index.js"></script>
+</body>
+</html>
